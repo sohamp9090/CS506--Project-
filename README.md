@@ -5,6 +5,7 @@ October Check-In: NBA Player Minutes Progress: https://docs.google.com/document/
 
 ## November Check-In
 November Check-In: NBA Player Minutes Modeling & Results: https://docs.google.com/document/d/1GkPFaCLQD4YvPwHmnoIjnjwT5oPCgQZc64D9Mmmikco/edit?tab=t.0
+
 Project Proposal: Predicting NBA Players Minutes Played 
 
 1. Project Description
