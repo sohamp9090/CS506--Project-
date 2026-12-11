@@ -1,6 +1,6 @@
 # Predicting NBA Player Minutes Played (CS 506 Final Project)
 
-**Presentation Video (10 Minutes):** `[PASTE YOUR UNLISTED YOUTUBE LINK HERE]`
+**Presentation Video (13 Minutes):** https://www.youtube.com/watch?v=AYlk76RxTRY
 
 **Team Members:** Soham Patel, Om Patel, Siddarth Praveen, Harsha Anand
 
